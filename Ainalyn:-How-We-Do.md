@@ -1,3 +1,5 @@
+# How We Designed Execution: Core, EIP, and “Constitutional Authority”
+
 > **A note on how we dispatch and verify work in a fast-moving marketplace, and why we put authority in one place.**
 
 ---
