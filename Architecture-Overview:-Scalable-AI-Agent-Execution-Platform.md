@@ -1,7 +1,7 @@
 # Architecture Overview: The "Diet MVP" Strategy
 
-> **Status:** Active
-> **Philosophy:** Pragmatism over Premature Optimization
+> **Status:** Active  
+> **Philosophy:** Pragmatism over Premature Optimization  
 > **Architecture Style:** Event-Driven Serverless / Hybrid Polyrepo
 
 ## 1. System Objectives
