@@ -2,7 +2,7 @@
 
 This space exists to **share how we think and build**.
 
-**Here we record:**
+Here we record:
 
 * How these ideas power **Ainalyn**
 * How we build **protocols that behave reliably**
