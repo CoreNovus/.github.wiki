@@ -1,5 +1,3 @@
-# Welcome to the CoreNovus GitHub Wiki
-
 This space exists to **share how we think and build**.
 
 Here we record:
