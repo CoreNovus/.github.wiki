@@ -1,3 +1,3 @@
 Our goal is simple:
 
-> **Make the platform predictable, auditable, and easy for teams to compose real work.**
+> **Make AI workflows verifiable, local execution reliable, and real-world systems easy for developers to build, compose, and trust.**
