@@ -1,3 +1,3 @@
 Our goal is simple:
 
-> **Make AI workflows verifiable, local execution reliable, and real-world systems easy for developers to build, compose, and trust.**
+> **Help people turn repeated AI conversations into workflows they can save, run again, share with others, and use across cloud, local devices, or IoT environments.**
